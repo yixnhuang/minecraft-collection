@@ -1,7 +1,7 @@
 # Minecraft Collection
 
 > [!IMPORTANT]
-> This repository is a private archive retained for personal reference. It is
+> This repository is a personal archive retained for reference. It is
 > not actively maintained and does not grant redistribution rights for archived
 > third-party content.
 
@@ -10,7 +10,7 @@ This repository is a curated personal archive of notable Minecraft maps and modp
 ![Content](https://img.shields.io/badge/Content-Maps_%26_Modpacks-62B47A)
 ![Maps](https://img.shields.io/badge/Maps-4-4C8527)
 ![Modpacks](https://img.shields.io/badge/Modpacks-1-8B6F47)
-![Status](https://img.shields.io/badge/Status-Private_Archive-6c757d)
+![Status](https://img.shields.io/badge/Status-Archived-6c757d)
 
 ## Overview
 
@@ -52,7 +52,7 @@ Ratings range from 1/5 (not recommended) to 5/5 (exceptional and highly recommen
 
 ## Project Status
 
-Archived. This private collection is retained for personal reference and has no
+Archived. This personal collection is retained for reference and has no
 planned feature development or routine maintenance.
 
 ## Rights and Attribution
